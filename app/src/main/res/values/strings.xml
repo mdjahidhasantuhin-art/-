@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">ওয়ালেট তুহিন</string>
+    <string name="nav_dashboard">ড্যাশবোর্ড</string>
+    <string name="nav_transactions">লেনদেন</string>
+    <string name="nav_analytics">বিশ্লেষণ</string>
+    <string name="nav_backup">ব্যাকআপ</string>
+    <string name="total_net_balance">মোট নিট ব্যালেন্স</string>
+    <string name="my_wallets">আমার ওয়ালেটসমূহ</string>
+    <string name="recent_transactions">সাম্প্রতিক লেনদেন</string>
+    <string name="see_all">সব দেখুন</string>
+    <string name="add_transaction">লেনদেন যোগ করুন</string>
+    <string name="edit_transaction">লেনদেন সম্পাদনা</string>
+    <string name="type_income">আয়</string>
+    <string name="type_expense">ব্যয়</string>
+    <string name="type_transfer">ট্রান্সফার</string>
+    <string name="save">সংরক্ষণ করুন</string>
+    <string name="cancel">বাতিল</string>
+    <string name="delete">মুছে ফেলুন</string>
+    <string name="edit">সম্পাদনা</string>
+    <string name="export_csv">CSV / Excel এক্সপোর্ট</string>
+    <string name="export_json">JSON ব্যাকআপ এক্সপোর্ট</string>
+    <string name="import_json">JSON ব্যাকআপ রিস্টোর</string>
+</resources>

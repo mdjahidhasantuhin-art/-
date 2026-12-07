@@ -1,0 +1,6 @@
+{
+  "name": "ওয়ালেট তুহিন",
+  "description": "ব্যক্তিগত আয়-ব্যয় ও মাল্টি-ওয়ালেট (ক্যাশ, বিকাশ, নগদ, রকেট, ব্যাংক) ট্র্যাকার অ্যাপ",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
